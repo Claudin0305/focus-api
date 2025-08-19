@@ -1,0 +1,44 @@
+# Python
+*.pyc
+*.pyo
+__pycache__/
+*.pyd
+
+# Environnements virtuels
+env/
+venv/
+ENV/
+.venv/
+
+# Django
+*.log
+*.pot
+*.py[cod]
+db.sqlite3
+/media
+/staticfiles
+
+# Environnement local / secrets
+.env
+.env.local
+.env.*.local
+
+# IDEs / éditeurs
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# Mac / Windows
+.DS_Store
+Thumbs.db
+
+# Coverage / test
+.coverage
+htmlcov/
+.tox/
+.pytest_cache/
+
+# Node / frontend (si utilisé)
+node_modules/
+dist/
